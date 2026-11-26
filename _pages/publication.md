@@ -44,7 +44,7 @@ comments: true
     <span><a href="https://iopscience.iop.org/article/10.3847/1538-4357/aeb2ea" target="_blank"><i>The Astrophysical Journal</i>. <b>1011</b>, 227</a>. [<a href="https://arxiv.org/abs/2606.29381" target="_blank">arXiv:2606.29381</a>]</span>
   </li>
   <li>
-    <span><u><b>Z. Xu</b></u>, M. Hosoya, W. F. McDonough, T. Sakai, H. Watanabe. (accepted).</span><br>
+    <span><u><b>Z. Xu</b></u>, M. Hosoya, W. F. McDonough, T. Sakai, H. Watanabe. (2027).</span><br>
     <span><b>Assessing the enrichment of heat-producing elements in deep-mantle structures using a directional geoneutrino detector. </b></span><br>
     <span><a href="https://www.sciencedirect.com/science/article/pii/S0012821X26006564" target="_blank"><i>Earth and Planetary Science Letters</i>. <b>698</b>, 120477</a>. [<a href="https://arxiv.org/abs/2606.15680" target="_blank">arXiv:2606.15680</a>]</span>
   </li>
