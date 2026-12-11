@@ -45,10 +45,10 @@ comments: true
 
 <h6 id="conf-2026">2026</h6>
 <ol reversed start="20" style="font-size: 1.0em; line-height: 1.6">
-  <li style="color: #bbbbbb;">
+  <li>
     <u><b>Zhihao Xu</b></u>, Misaki Hosoya, William F. McDonough, Taichi Sakai, Hiroko Watanabe.<br>
     <span><b>Mapping deep-mantle compositional heterogeneity with directional geoneutrino detection. </b></span><br>
-    <span><a href="https://eri-ndc.eri.u-tokyo.ac.jp/IWGS" target="_blank">International Workshop on Geoneutrino Science: Bridging Particle Physics and Earth Sciences</a>. Earthquake Research Institute, The University of Tokyo, Tokyo, Japan. (December 2026, oral, in preparation).</span><br>
+    <span><a href="https://eri-ndc.eri.u-tokyo.ac.jp/IWGS" target="_blank">International Workshop on Geoneutrino Science: Bridging Particle Physics and Earth Sciences</a>. Earthquake Research Institute, The University of Tokyo, Tokyo, Japan. (December 2026, oral).</span><br>
     <span style="color: red">Invited talk.</span>
   </li>
   <li>
