@@ -340,7 +340,7 @@ comments: true
     <span><b>マントル地球ニュートリノ直接観測に向けた海洋底反ニュートリノ検出器の研究開発 18：プロトタイプによる海底環境放射線の検出感度評価. </b></span><br>
     <span><a href="https://www.jps.or.jp/activities/meetings/spring/spring_index.php" target="_blank">日本物理学会2027年春季大会</a>. オンライン. (2027年3月, 口頭, 準備中).</span><br>
   </li>
-
+</ol>
 
 </div>
 
