@@ -43,6 +43,15 @@ comments: true
 
 <h5 id="conf">Public Presentations</h5>
 
+<h6 id="conf-2027">2027</h6>
+<ol reversed start="21" style="font-size: 1.0em; line-height: 1.6">
+  <li style="color: #bbbbbb;">
+    <u><b>許智豪</b></u>, 細谷南咲, William F. McDonough, 酒井汰一, 渡辺寛子, for OBD Consortium.<br>
+    <span><b>マントル地球ニュートリノ直接観測に向けた海洋底反ニュートリノ検出器の研究開発 19：深部マントル構造の放射性元素濃集に対する感度評価. </b></span><br>
+    <span><a href="https://www.jps.or.jp/activities/meetings/spring/spring_index.php" target="_blank">日本物理学会2027年春季大会</a>. オンライン. (2027年3月, 口頭, 準備中).</span><br>
+  </li>
+</ol>
+
 <h6 id="conf-2026">2026</h6>
 <ol reversed start="20" style="font-size: 1.0em; line-height: 1.6">
   <li>
@@ -323,6 +332,15 @@ comments: true
     <span><a href="https://ifcen.sysu.edu.cn/nu-geoscience2026/" target="_blank">Neutrino Geoscience 2026</a>. Sun Yat-sen University (Zhuhai Campus), Zhuhai, China. (November 2026, oral).</span><br>
   </li>
 </ol>
+
+<h6 id="colab-2027">2027</h6>
+<ol start="10" style="font-size: 0.88em; line-height: 1.35">
+  <li style="color: #bbbbbb;">
+    細谷南咲, William F. McDonough, 酒井汰一, 渡辺寛子, <u><b>許智豪</b></u>, for OBD Consortium.<br>
+    <span><b>マントル地球ニュートリノ直接観測に向けた海洋底反ニュートリノ検出器の研究開発 18：プロトタイプによる海底環境放射線の検出感度評価. </b></span><br>
+    <span><a href="https://www.jps.or.jp/activities/meetings/spring/spring_index.php" target="_blank">日本物理学会2027年春季大会</a>. オンライン. (2027年3月, 口頭, 準備中).</span><br>
+  </li>
+
 
 </div>
 
